@@ -63,7 +63,7 @@ const App = () => {
               iconTheme: { primary: "#22c55e", secondary: "#fff" },
             },
             error: {
-              iconTheme: { primary: "#ef4444", secondary: "#fff" },
+              iconTheme: { primary: "#b24d4d", secondary: "#fff" },
             },
           }}
         />
